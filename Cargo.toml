@@ -1,0 +1,28 @@
+[package]
+name = "kumbukumbu-rag-sdk-rust"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+authors = ["Kionowo <support@kumbukumbu.dev>"]
+license = "Apache-2.0"
+repository = "https://github.com/kionowo/kumbukumbu-rag-sdk-rust"
+description = "Async Rust client for the Kumbukumbu RAG server"
+readme = "README.md"
+keywords = ["rag", "vector-search", "retrieval", "semantic-search", "client"]
+categories = ["api-bindings"]
+exclude = [".github"]
+
+[dependencies]
+percent-encoding = "2.3"
+rand = "0.10"
+reqwest = { version = "0.13", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["time"] }
+tracing = "0.1"
+url = "2.4"
+
+[dev-dependencies]
+mockito = "1.2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
